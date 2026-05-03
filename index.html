@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Website</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playwrite+NO:wght@100..400&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <style>
+        .navbar-nav {
+            --bs-nav-link-color: #F5F5F5;
+            gap: 30px;
+        }
+
+        .collapse{
+            justify-content: center;
+            margin-top: 30px;
+        }
+
+        .nav-link{
+            font-size: 25px;
+            font-family: "Noto Serif", serif;
+        }
+
+        @media (max-width: 600px) {
+            .nav-link{
+                font-size: 13px;
+            }
+        }
+    </style>
+</head>
+
+
+<body class="boies">
+    <section id="background">
+        <div class="bcontainer">    
+            <nav class="navbar navbar-expand-lg" data-bs-theme="dark">
+                <div class="container-fluid">
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#menuPortofolio" aria-controls="menuPortofolio" aria-expanded="false"
+                        aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+
+                    <div class="collapse navbar-collapse" id="menuPortofolio">
+                        <ul class="navbar-nav">
+                            <li class="nav-item"><a href="#background" class="nav-link">Home</a></li>
+                            <li class="nav-item"><a href="#resume" class="nav-link">What I Do</a></li>
+                            <li class="nav-item"><a href="#Projects" class="nav-link">Projects</a></li>
+                            <li class="nav-item"><a href="#about-me" class="nav-link">About me</a></li>
+                            <li class="nav-item"><a href="#footer" class="nav-link">Contact</a></li>
+                        </ul>
+                    </div>
+
+                </div>
+            </nav>
+            <div class="text">
+                <h1 class="title">
+                    I'm Steven
+                </h1>
+                <h2 class="job">
+                    An Electrical Engineering
+                </h2>
+            </div>
+        </div>
+    </section>
+
+    <section id="resume">
+        <div class="rcontainer">
+            <div class="profile">
+                <img class="profile-img" src="./assets/profile_rm.png" alt="profile image" height="190px">
+            </div>
+            <div class="description">
+                <h2 class="Hello">
+                    Hello.
+                </h2>
+                <p>
+                    Here is some of my project so far
+                </p>
+            </div>
+            <div class="skill-container">
+                <div class="skill">
+                    <div class="Card">
+                        <div class="icon"><img src="./assets/embeded_icon.png" alt="embeded_icon" height="70px"></div>
+                        <h2 class="head">Embeded System</h2>
+                        <ul>
+                            <li>
+                                Autonomous Drone using Jetson SBC and Pixhawk
+                            </li>
+                            <li>
+                                Environment Monitoring System with grafana dashboard
+                            </li>
+                            <li>
+                                Edge Computing for detecting wall crack in coal mining
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="Card">
+                        <div class="icon"><img src="./assets/fpga_icon.png" alt="fpga_icon" height="70px" width="100px">
+                        </div>
+                        <h2 class="head">Chip Design</h2>
+                        <ul>
+                            <li>
+                                Designing CMOS Inverter
+                            </li>
+                            <li>
+                                Designing Counter in verilog
+                            </li>
+                            <li>
+                                Designing Multiplexer 4 to 1 in verilog
+                            </li>
+                            <li>
+                                Designing FSM Meally and Moore Machine in verilog
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="Card">
+                        <div class="icon"><img src="./assets/software_icon.png" alt="software_icon" height="70px"
+                                width="90px"></div>
+                        <h2 class="head">Software Used</h2>
+                        <ul>
+                            <li>Cadence EDA Tools</li>
+                            <li>Arduino IDE</li>
+                            <li>Vivado and Iverilog</li>
+                            <li>ROS2 Humble and gazebo</li>
+                            <li>AutoCAD</li>
+                            <li>FreeCAD and Blender</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="Projects">
+        <h2 class="title-project">Projects</h2>
+        <div class="pcontainer">
+            <div class="drone">
+                <div class="descript">
+                    <h2 class="title-drone"> Autonomous Drone Transporter</h2>
+                    <p class="explain">Autonomusly navigating through obstacle, lifting and dropping object to
+                        destinated place. Travel speed up to 60 km/h. Components: Jetson Orin Nano, Pixhawk 6C. Sensors:
+                        Optical Flow, Lidar A1, Webcam, GPS. </p>
+                </div>
+                <div class="image-drone">
+                    <img src="./assets/drone.png" alt="drone-image">
+                </div>
+            </div>
+            <div class="CMOS">
+                <div class="image-drone">
+                    <img src="./assets/cadence.png" alt="CMOS">
+                </div>
+                <div class="descript inverter">
+                    <h2 class="title-drone"> CMOS Cadence Design</h2>
+                    <p class="explain">Simulation, design schematic, layout, fabrication, and testing of cmos inverter
+                        in EDA tools Cadence. This CMOS consists of pmos and nmos transistor.</p>
+                </div>
+            </div>
+            <div class="EMS">
+                <div class="descript">
+                    <h2 class="title-drone"> Environment Monitoring Server</h2>
+                    <p class="explain">Monitoring Server that consists of Temperature, Humidity, Energy, Current,
+                        Voltage, Watt. That put in each server rack. The data will be shown to OLED Display and in
+                        grafana dashboard using Ethernet conected to InfluxDB server and grafana dashboard for display.
+                        Its using ESP32-S3-ETH and sensor like SHT35, PZEM-004-T. </p>
+                </div>
+                <div class="image-drone">
+                    <img src="./assets/EMS.jpeg" alt="drone-image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about-me">
+        <h2 class="title-about">About me?</h2>
+        <div class="about">
+            <div class="about-container">
+                <p class="explain-about">I'm currently a thrid year electrical engineering student. I joined the
+                    robotics organization called
+                    sikonek. In this organization i included in UAV team. I also became laboratory asistant which called
+                    Computer Control like Microprocessor, Control System, Embeded System, Digital System and Computation
+                    Numerical and Symbolic. I love watching anime and playing games like league of legend and arknight.
+                </p>
+                <h3 class="similar">Feel similar, let's talk about it!</h3>
+                <div class="btn-con">
+                    <a class="btnp" href="https://www.instagram.com/stevengerald177?igsh=M3ljaDN4ajFtcGcy">CONTACT
+                        ME</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="footer">
+        <div class="bot-footer">
+            <div class="container-footer">
+                <h2><a class="linkedin"
+                        href="https://www.linkedin.com/in/steven-gerald-4b7107317?utm_source=share_via&utm_content=profile&utm_medium=member_android">Linkedin</a>
+                </h2>
+                <h2><a class="linkedin" href="https://x.com/Stvn29755">Twitter</a></h2>
+                <h2><a class="linkedin" href="https://github.com/Steven-Udem">Github</a></h2>
+            </div>
+            <h2 class="copyright">© 2026 Steven Gerald</h2>
+        </div>
+    </section>
+</body>
+
+</html>

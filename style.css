@@ -1,0 +1,369 @@
+.boies {
+    margin: 0;
+    background-color: #215B63;
+}
+
+.bcontainer {
+    background-image: linear-gradient(to bottom, transparent 10%, #215B63 100%),
+        /* Gradien pelebur agar menyatu ke rcontainer */
+        linear-gradient(rgba(255, 255, 255, 0), rgba(255, 255, 255, 0.05)),
+        url("./assets/back1.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    padding: 0;
+    margin: 0;
+}
+
+.text {
+    margin: 0;
+    padding-top: 200px;
+}
+
+.title {
+    font-size: 100px;
+    margin: 0;
+    text-align: center;
+    font-family: "Noto Serif", serif;
+    letter-spacing: 2px;
+    font-weight: bold;
+    color: whitesmoke;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.job {
+    text-align: center;
+    font-family: "Playwrite NO", cursive;
+    font-size: 30px;
+    color: whitesmoke;
+}
+
+.rcontainer {
+    padding-top: 90px;
+    background-color: #215B63;
+}
+
+.profile {
+    display: flex;
+    justify-content: center;
+}
+
+
+.description {
+    text-align: center;
+    font-size: 30px;
+    font-family: "Playwrite NO", cursive;
+    padding-left: 10px;
+    padding-right: 10px;
+
+}
+
+.Hello {
+    margin: 0;
+    color: whitesmoke;
+}
+
+p {
+    font-family: "Merriweather", serif;
+    margin: 0;
+    color: whitesmoke;
+}
+
+.skill-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    min-height: 40vh;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.skill {
+    margin-top: 5px;
+    display: grid;
+    width: 100%;
+    max-width: 1400px;
+    gap: 100px;
+    grid-template-rows: repeat(auto-fit, minmax(400px));
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    color: whitesmoke;
+    font-family: "Noto Serif", serif;
+}
+
+.Card {
+    background-color: #00223E;
+    border-radius: 20px;
+    padding-top: 30px;
+    padding-right: 10px;
+    padding-left: 10px;
+    box-shadow: 15px 15px black;
+}
+
+
+.head {
+    text-align: center;
+    margin-bottom: 0;
+    font-size: 30px;
+}
+
+.icon {
+    display: flex;
+    justify-content: center;
+}
+
+li {
+    font-size: 18px;
+}
+
+.pcontainer {
+    margin: 50px 100px;
+    min-height: 100vh;
+    border: solid #00223E 5px;
+    border-radius: 20px;
+}
+
+.title-project {
+    margin-top: 60px;
+    text-align: center;
+    font-size: 70px;
+    color: whitesmoke;
+    font-family: "Noto Serif", serif;
+}
+
+.drone {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    padding: 20px;
+    padding-bottom: 0px;
+}
+
+.title-drone {
+    font-size: 30px;
+    color: whitesmoke;
+    font-family: "Noto Serif", serif;
+}
+
+.descript {
+    max-width: 1000px;
+    flex: 1 1 375px;
+    text-align: justify;
+}
+
+.explain {
+    font-size: 25px;
+    font-weight: normal;
+}
+
+.image-drone {
+    flex: 1 1 400px;
+}
+
+.image-drone img {
+    width: 100%;
+}
+
+.CMOS {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    padding-left: 20px;
+    padding-right: 20px;
+    margin-bottom: 0;
+}
+
+.EMS {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    padding: 20px;
+    padding-top: 0;
+    padding-bottom: 0px;
+}
+
+.about {
+    margin-left: 100px;
+    margin-right: 100px;
+}
+
+
+.title-about {
+    font-size: 50px;
+    margin-top: 90px;
+    color: whitesmoke;
+    font-family: "Noto Serif", serif;
+    text-align: center;
+}
+
+.explain-about {
+    font-size: 25px;
+    font-weight: normal;
+    text-align: justify;
+    max-width: 100%;
+}
+
+.similar {
+    font-size: 30px;
+    color: whitesmoke;
+    font-family: "Noto Serif", serif;
+    text-align: center;
+}
+
+.btn-con{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.btnp {
+    background: #11cdd4;
+    background-image: -webkit-linear-gradient(top, #11cdd4, #11999e);
+    background-image: -moz-linear-gradient(top, #11cdd4, #11999e);
+    background-image: -ms-linear-gradient(top, #11cdd4, #11999e);
+    background-image: -o-linear-gradient(top, #11cdd4, #11999e);
+    background-image: linear-gradient(to bottom, #11cdd4, #11999e);
+    -webkit-border-radius: 8px;
+    -moz-border-radius: 8px;
+    border-radius: 8px;
+    font-family: "Montserrat", sans-serif;
+    color: #ffffff;
+    font-size: 20px;
+    padding: 10px 20px 10px 20px;
+    text-decoration: none;
+}
+
+.btnp:hover {
+    background: #11999e;
+    background-image: -webkit-linear-gradient(top, #11999e, #0e8084);
+    background-image: -moz-linear-gradient(top, #11999e, #0e8084);
+    background-image: -ms-linear-gradient(top, #11999e, #0e8084);
+    background-image: -o-linear-gradient(top, #11999e, #0e8084);
+    background-image: linear-gradient(to bottom, #11999e, #0e8084);
+}
+
+
+.bot-footer{
+    background-color: #0e8084;
+    margin-top: 40px;
+    height: 20vh;
+    padding-top: 20px;
+}
+
+.container-footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 120px;
+
+}
+
+.linkedin{
+    font-family: "Noto Serif", serif;
+    color: #BBD5DA;
+    text-decoration: none;
+    font-weight: normal;
+    font-size: 25px;
+}
+
+.linkedin:hover{
+    color: #FFE8BE;
+}
+
+.copyright{
+    margin-top: 50px;
+    color: whitesmoke;
+    font-weight: normal;
+    text-align: center;
+    font-family: "Noto Serif", serif;
+    font-size: 20px;
+}
+
+@media (max-width: 1050px) {
+    .inverter {
+        order: -1;
+    }
+
+    .image-drone {
+    margin-bottom: 20px;
+}
+}
+
+@media (max-width: 600px) {
+    .container-footer{
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+
+    .bot-footer{
+        height: 30vh;
+    }
+
+    .title{
+        padding-left: 30px;
+        padding-right: 30px;
+        font-size: 50px;
+        margin-bottom: 10px;
+    }
+
+    .job{
+        padding-left: 5px;
+        padding-right: 5px;
+        font-size: 20px;
+    }
+
+    .rcontainer{
+        margin-right: 10px;
+    }
+
+    .title-project{
+        font-size: 50px;
+    }
+    
+    .pcontainer{
+        margin-left: 5px;
+        margin-right: 7px;
+    }
+
+    .explain{
+        font-size: 20px;
+    }
+
+    .title-drone{
+        font-size: 25px;
+        text-align: center;
+    }
+
+    .title-about{
+        font-size: 35px;
+        margin-bottom: 10px;
+    }
+
+    .about{
+        margin-left: 10px;
+        margin-right: 10px;
+    }
+
+    .explain-about{
+        font-size: 20px;
+    }
+
+    .similar{
+        font-size: 25px;
+    }
+
+    .copyright{
+        margin-top: 20px;
+    }
+}
